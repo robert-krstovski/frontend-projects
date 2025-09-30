@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Challenge-08 bootstrap</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-custom-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand text-uppercase" href="#">Glozzom</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase">
+            <li class="nav-item nav-border-start">
+              <a
+                class="nav-link active border-start border-3 text-white"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./AboutUs.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--  Carousel Section  -->
+    <div
+      id="carouselExampleCaptions"
+      class="carousel slide"
+      style="height: 70vh"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./Images/image1.jpg" class="d-block w-100" alt="image1" />
+          <div class="carousel-caption d-none d-sm-block text-end">
+            <h1>Heading One</h1>
+            <p>
+              Lorem ipsum dolor sit amet, connecter adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <button type="button" class="btn btn-danger">Sign Up Now</button>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./Images/image2.jpg" class="d-block w-100" alt="image2" />
+          <div class="carousel-caption d-none d-sm-block">
+            <h1>Heading Two</h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <button type="button" class="btn btn-primary">Learn More</button>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./Images/image3.jpg" class="d-block w-100" alt="image3" />
+          <div class="carousel-caption d-none d-sm-block text-shadow-custom">
+            <h1>Heading Three</h1>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <button type="button" class="btn btn-success">Learn More</button>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!--  Features Section  -->
+    <div class="container my-3">
+      <div class="row text-center">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <div class="card-body">
+              <i class="fa-solid fa-gear fa-2x mb-3"></i>
+              <h3 class="card-title">Turning gears</h3>
+              <p class="card-text">
+                Erant interpretaris ut mea, causae inimicus expetenda
+                iterpretans ut mea, causae iinicus e an eam. Adipiscing elit
+                erant.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <div class="card-body">
+              <i class="fa-solid fa-cloud fa-2x mb-3"></i>
+              <h3 class="card-title">Sending data</h3>
+              <p class="card-text">
+                Erant interpretaris ut mea, causae inimicus expetenda
+                iterpretans ut mea, causae iinicus e an eam. Adipiscing elit
+                erant.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <div class="card-body">
+              <i class="fa-solid fa-cart-shopping fa-2x mb-3"></i>
+              <h3 class="card-title">Making money</h3>
+              <p class="card-text">
+                Erant interpretaris ut mea, causae inimicus expetenda
+                iterpretans ut mea, causae iinicus e an eam. Adipiscing elit
+                erant.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  Parallax Section 1  -->
+    <div
+      class="parallax-section parallax-img-1 d-flex flex-column justify-content-center align-items-center text-white text-center px-3"
+    >
+      <h2>Are you ready to get started?</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+    <!-- Feature Highlight Section -->
+    <div class="container my-3">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <div class="card h-100 border-0">
+            <div class="card-body">
+              <h2 class="card-title">Lorem ipsum</h2>
+              <p class="card-text">
+                Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+                quae ab illo inventore veritatis et quasi Boler id rth uhices
+                vehieula utid elt. architecto beatae vitae dicta sunt explicabo.
+                Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit
+                aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                voluptatem sequi nesciunt.
+              </p>
+              <button class="btn btn-outline-danger">Learn More</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 border-0">
+            <img
+              src="./Images/laptop.png"
+              class="card-img-top img-fluid"
+              alt="Description"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  Parallax Section 2  -->
+    <div
+      class="parallax-section parallax-img-2 d-flex flex-column justify-content-center align-items-center text-white text-center"
+    >
+      <button
+        type="button"
+        class="btn mb-3"
+        style="width: 60px; height: 60px; font-size: 2rem"
+        data-bs-toggle="modal"
+        data-bs-target="#videoModal"
+      >
+        <i class="fa-solid fa-play text-white"></i>
+      </button>
+      <h2>See what we do</h2>
+    </div>
+    <!-- Video Modal -->
+    <div
+      class="modal fade"
+      id="videoModal"
+      tabindex="-1"
+      aria-labelledby="videoModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <iframe
+              width="100%"
+              height="315"
+              src="https://www.youtube.com/embed/GnlL8IHUz_E?si=2NKQmgQqHk5aFlMU"
+              title="YouTube video player"
+              frameborder="0"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Gallery Section -->
+    <div class="container my-5">
+      <h2 class="text-center mb-3">Photo Gallery</h2>
+      <p class="text-center mb-5">Check out our photos.</p>
+      <div class="row g-4">
+        <!-- Gallery Image 1 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal1"
+          >
+            <img src="./Images/1.png" class="img-fluid" alt="Gallery 1" />
+          </button>
+        </div>
+        <!-- Gallery Image 2 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal2"
+          >
+            <img src="./Images/2.png" class="img-fluid" alt="Gallery 2" />
+          </button>
+        </div>
+        <!-- Gallery Image 3 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal3"
+          >
+            <img src="./Images/3.png" class="img-fluid" alt="Gallery 3" />
+          </button>
+        </div>
+        <!-- Gallery Image 4 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal4"
+          >
+            <img src="./Images/4.png" class="img-fluid" alt="Gallery 4" />
+          </button>
+        </div>
+        <!-- Gallery Image 5 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal5"
+          >
+            <img src="./Images/5.png" class="img-fluid" alt="Gallery 5" />
+          </button>
+        </div>
+        <!-- Gallery Image 6 -->
+        <div class="col-12 col-md-4">
+          <button
+            class="btn p-0 w-100"
+            data-bs-toggle="modal"
+            data-bs-target="#galleryModal6"
+          >
+            <img src="./Images/6.png" class="img-fluid" alt="Gallery 6" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modals for each image -->
+    <div class="modal fade" id="galleryModal1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/1.png"
+              class="img-fluid rounded"
+              alt="Gallery 1"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="galleryModal2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/2.png"
+              class="img-fluid rounded"
+              alt="Gallery 2"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="galleryModal3" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/3.png"
+              class="img-fluid rounded"
+              alt="Gallery 3"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="galleryModal4" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/4.png"
+              class="img-fluid rounded"
+              alt="Gallery 4"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="galleryModal5" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/5.png"
+              class="img-fluid rounded"
+              alt="Gallery 5"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="galleryModal6" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body text-center p-3">
+            <img
+              src="./Images/6.png"
+              class="img-fluid rounded"
+              alt="Gallery 6"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Newsletter Signup Section -->
+    <div class="container-fluid bg-custom-dark text-white py-4">
+      <h2 class="text-center mb-3">Sign Up for our newsletter</h2>
+      <p class="text-center mb-4">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
+        sit amet, consectetur.
+      </p>
+      <form class="row g-4 justify-content-center align-items-center">
+        <div class="col-12 col-md-3">
+          <input
+            type="text"
+            class="form-control w-100"
+            placeholder="Enter Name"
+            required
+          />
+        </div>
+        <div class="col-12 col-md-3">
+          <input
+            type="email"
+            class="form-control w-100"
+            placeholder="Enter E-mail"
+            required
+          />
+        </div>
+        <div class="col-12 col-md-auto text-center">
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+      </form>
+    </div>
+    <!-- Footer Section -->
+    <footer class="bg-black text-white text-center py-3">
+      Copyright 2018 &copy; Glozzom
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

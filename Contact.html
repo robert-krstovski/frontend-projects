@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Challenge-08 bootstrap</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-custom-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand text-uppercase" href="./Home.html">Glozzom</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase">
+            <li class="nav-item">
+              <a class="nav-link" href="./Home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./AboutUs.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Blog.html">Blog</a>
+            </li>
+            <li class="nav-item nav-border-start">
+              <a
+                class="nav-link active border-start border-3 text-white"
+                href="#"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Banner Section -->
+    <div class="parallax-section aboutus-hero px-3">
+      <h2>Contact Us</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+    <!-- Contact Section -->
+    <div class="container my-5">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border border-2">
+            <div class="card-body">
+              <h4 class="card-title mb-3">Get in Touch</h4>
+              <p class="mb-2">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              </p>
+              <h5 class="mb-2">Address</h5>
+              <p class="mb-2">550 Main st Boston MA</p>
+              <h5 class="mb-2">E-mail</h5>
+              <p class="mb-2">test@test.com</p>
+              <h5 class="mb-2">Phone</h5>
+              <p class="mb-2">(555)555-5555</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="card h-100 border border-2">
+            <div class="card-body">
+              <h4 class="card-title mb-4">Send us a message</h4>
+              <form>
+                <div class="row mb-3">
+                  <div class="col">
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="First Name"
+                      required
+                    />
+                  </div>
+                  <div class="col">
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Last Name"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="row mb-3">
+                  <div class="col">
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="E-mail"
+                      required
+                    />
+                  </div>
+                  <div class="col">
+                    <input
+                      type="tel"
+                      class="form-control"
+                      placeholder="Phone Number"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Message"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-outline-danger w-100">
+                  Submit
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Team Members Section -->
+    <div class="container-fluid pt-3 bg-custom-dark">
+      <h2 class="text-center mb-2 text-white">Our Staff</h2>
+      <hr
+        class="mx-auto my-3"
+        style="width: 80%; border-width: 2px; border-color: #000"
+      />
+      <div class="row justify-content-center text-center text-white">
+        <!-- Staff Member 1 -->
+        <div class="col-12 col-md-3 mb-4">
+          <img
+            src="./Images/person1.jpg"
+            class="rounded-circle mb-3"
+            style="width: 120px; height: 120px; object-fit: cover"
+            alt="Staff 1"
+          />
+          <h5 class="mb-1">John Doe</h5>
+          <p class="mb-0">Marketing Manager</p>
+        </div>
+        <!-- Staff Member 2 -->
+        <div class="col-12 col-md-3 mb-4">
+          <img
+            src="./Images/person2.jpg"
+            class="rounded-circle mb-3"
+            style="width: 120px; height: 120px; object-fit: cover"
+            alt="Staff 2"
+          />
+          <h5 class="mb-1">Sarah Wiliams</h5>
+          <p class="mb-0">Business Manager</p>
+        </div>
+        <!-- Staff Member 3 -->
+        <div class="col-12 col-md-3 mb-4">
+          <img
+            src="./Images/person3.jpg"
+            class="rounded-circle mb-3"
+            style="width: 120px; height: 120px; object-fit: cover"
+            alt="Staff 3"
+          />
+          <h5 class="mb-1">John Doe</h5>
+          <p class="mb-0">CEO</p>
+        </div>
+        <!-- Staff Member 4 -->
+        <div class="col-12 col-md-3 mb-4">
+          <img
+            src=".//Images/person4.jpg"
+            class="rounded-circle mb-3"
+            style="width: 120px; height: 120px; object-fit: cover"
+            alt="Staff 4"
+          />
+          <h5 class="mb-1">Steve Smith</h5>
+          <p class="mb-0">Web Developer</p>
+        </div>
+      </div>
+    </div>
+    <!-- Footer Section -->
+    <footer class="bg-black text-white text-center py-3">
+      Copyright 2018 &copy; Glozzom
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

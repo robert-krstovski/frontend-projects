@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Challenge-08 bootstrap</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm bg-custom-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand text-uppercase" href="./Home.html">Glozzom</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-uppercase">
+            <li class="nav-item">
+              <a class="nav-link" href="./Home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./AboutUs.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Services.html">Services</a>
+            </li>
+            <li class="nav-item nav-border-start">
+              <a
+                class="nav-link active border-start border-3 text-white"
+                href="#"
+                >Blog</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Banner Section -->
+    <div class="parallax-section aboutus-hero px-3">
+      <h2>Read our blog</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+    <!-- Blog Posts Section -->
+    <div class="container my-5">
+      <div class="row g-4">
+        <!-- Card Nb.1 -->
+        <div class="col-md-4 d-flex flex-column gap-4">
+          <div class="card h-100 border border-2">
+            <img
+              src="./Images/blog1.jpg"
+              class="card-img-top img-fluid mt-2 mx-auto d-block"
+              style="width: 95%"
+              alt="Image 1"
+            />
+            <div class="card-body pt-3">
+              <h5 class="card-title">Blog post one</h5>
+              <p class="card-text small text-muted mb-2">
+                Written by Jeff on 07/20
+              </p>
+              <hr
+                class="my-2"
+                style="
+                  width: 90%;
+                  margin-left: auto;
+                  margin-right: auto;
+                  border-width: 2px;
+                "
+              />
+              <p class="card-text mt-3">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis dolore magna aliqua. nostrud
+                exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                sint occaecat cupidatat non proident, sunt in culpa qui officia
+                deserunt mollit anim id est laborum..
+              </p>
+            </div>
+          </div>
+          <div class="card h-100 border border-2">
+            <div class="card-body pt-4">
+              <p class="card-text mb-2" style="font-size: 1.1rem">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <p class="card-text small mb-0">Someone famous in Source Title</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card Nb.2 -->
+        <div class="col-md-4 d-flex flex-column gap-4">
+          <div class="card h-100 border border-2">
+            <img
+              src="./Images/blog2.jpg"
+              class="card-img-top img-fluid mt-2 mx-auto d-block"
+              style="width: 95%"
+              alt="Image 2"
+            />
+            <div class="card-body pt-3">
+              <h5 class="card-title">Blog post two</h5>
+              <p class="card-text small text-muted mb-2">
+                Written by Jeff on 07/20
+              </p>
+              <hr
+                class="my-2"
+                style="
+                  width: 90%;
+                  margin-left: auto;
+                  margin-right: auto;
+                  border-width: 2px;
+                "
+              />
+              <p class="card-text mt-3">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis dolore magna aliqua. nostrud
+                exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                sint occaecat cupidatat non proident, sunt in culpa qui officia
+                deserunt mollit anim id est laborum..
+              </p>
+            </div>
+          </div>
+          <div class="card h-100 border border-2 bg-danger text-white">
+            <div class="card-body pt-4">
+              <p class="card-text mb-2" style="font-size: 1.1rem">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <p class="card-text small mb-0">Someone famous in Source Title</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card Nb.3 -->
+        <div class="col-md-4 d-flex flex-column gap-4">
+          <div class="card h-100 border border-2">
+            <img
+              src="./Images/blog3.jpg"
+              class="card-img-top img-fluid mt-2 mx-auto d-block"
+              style="width: 95%"
+              alt="Image 3"
+            />
+            <div class="card-body pt-3">
+              <h5 class="card-title">Blog post three</h5>
+              <p class="card-text small text-muted mb-2">
+                Written by Jeff on 07/20
+              </p>
+              <hr
+                class="my-2"
+                style="
+                  width: 90%;
+                  margin-left: auto;
+                  margin-right: auto;
+                  border-width: 2px;
+                "
+              />
+              <p class="card-text mt-3">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis dolore magna aliqua. nostrud
+                exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor in reprehenderit in voluptate
+                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                sint occaecat cupidatat non proident, sunt in culpa qui officia
+                deserunt mollit anim id est laborum..
+              </p>
+            </div>
+          </div>
+          <div class="card h-100 border border-2 bg-primary text-white">
+            <div class="card-body pt-4">
+              <p class="card-text mb-2" style="font-size: 1.1rem">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <p class="card-text small mb-0">Someone famous in Source Title</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer Section -->
+    <footer class="bg-black text-white text-center py-3">
+      Copyright 2018 &copy; Glozzom
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
