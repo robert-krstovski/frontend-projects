@@ -1,0 +1,77 @@
+@use "../abstracts/variables" as var;
+@use "../abstracts/mixins" as mix;
+@use "sass:math";
+
+.navbar {
+  @extend %section-padding;
+  padding-inline: var.rem-calc(20) var.rem-calc(60);
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.wrapper-80 {
+  @extend %wrap;
+  display: flex;
+  flex-direction: column;
+
+  & > :nth-child(1) {
+    margin-bottom: var.rem-calc(100);
+  }
+
+  & > :nth-child(2) {
+    margin-bottom: var.rem-calc(250);
+  }
+
+  @include mix.tablet-styles {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: math.div(var.$gutter-base, 2);
+
+    & > :nth-child(1) {
+      margin-bottom: 0;
+    }
+
+    ul,
+    p {
+      display: none;
+    }
+  }
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:not(:last-child) {
+      margin-bottom: math.div(var.$gutter-base, 2);
+    }
+  }
+}
+
+p {
+  font-size: math.div(var.$gutter-base, 2);
+
+  a {
+    font-weight: var.$font-weight-bold;
+  }
+}
+
+.hamburger-menu {
+  display: none;
+
+  @include mix.tablet-styles {
+    display: block;
+    background-color: transparent;
+    border: none;
+  }
+}

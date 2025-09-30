@@ -1,0 +1,158 @@
+.navbar {
+  padding-block: 3.75rem;
+}
+@media screen and (max-width: 768px) {
+  .navbar {
+    padding-block: 1.875rem;
+  }
+}
+
+.wrapper-80 {
+  width: 80%;
+  margin-inline: auto;
+}
+@media screen and (max-width: 768px) {
+  .wrapper-80 {
+    width: 100%;
+    padding-inline: 0.9375rem;
+  }
+}
+
+.flex-container {
+  display: flex;
+  width: 100%;
+}
+.flex-container .navbar {
+  position: fixed;
+  width: 20%;
+  height: 100vh;
+  top: 0;
+  left: 0;
+}
+.flex-container .gallery {
+  width: 80%;
+  margin-left: 20%;
+}
+@media screen and (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .flex-container .navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .flex-container .gallery {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.navbar {
+  padding-left: 20px;
+  padding-right: 60px;
+}
+.navbar img {
+  width: 100%;
+  height: auto;
+}
+
+.wrapper-80 {
+  display: flex;
+  flex-direction: column;
+}
+.wrapper-80 > :nth-child(1) {
+  margin-bottom: 100px;
+}
+.wrapper-80 > :nth-child(2) {
+  margin-bottom: 250px;
+}
+@media screen and (max-width: 768px) {
+  .wrapper-80 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .wrapper-80 ul {
+    display: none;
+  }
+  .wrapper-80 p {
+    display: none;
+  }
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+ul li:hover {
+  text-decoration: underline;
+}
+ul li:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 14px;
+}
+p a {
+  font-weight: bold;
+}
+
+.hamburger-menu {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  .hamburger-menu {
+    display: block;
+  }
+}
+
+.gallery {
+  margin: 0;
+  padding: 0;
+}
+.gallery .Image-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.gallery .Image-container .image-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-basis: 33.333%;
+  height: 50vh;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+.gallery .Image-container .image-item img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+.gallery .Image-container .image-item .image-text {
+  position: absolute;
+  color: rgb(19, 7, 7);
+  font-size: 1.5rem;
+  text-align: center;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  padding-block: 15px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gallery .Image-container .image-item:hover img {
+  opacity: 0;
+}
+.gallery .Image-container .image-item:hover .image-text {
+  opacity: 1;
+}/*# sourceMappingURL=index.css.map */
